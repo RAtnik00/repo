@@ -12,12 +12,16 @@
         },
         {
           "class": "DepictionMarkdownView",
+          "markdown": "**Public beta.** System dialogs have separate glass and tint controls and can be disabled under Elements. Please check text contrast in both appearances. Version 0.1.0 remains available."
+        },
+        {
+          "class": "DepictionMarkdownView",
           "markdown": "Customizable glass materials for SpringBoard and Spotlight. Dock, folders, notifications, Control Center, volume HUD, lock screen controls and Search. Keyboard styling is not included."
         },
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.1.0"
+          "text": "0.1.1~beta1"
         },
         {
           "class": "DepictionTableTextView",
@@ -39,6 +43,14 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "0.1.1 beta 1"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Added glass for SpringBoard dialogs, with a live preview and separate controls.\n- Improved text contrast and kept the glass material consistent across themes.\n- Added About, developer support, and a SpringBoard restart action."
+        },
         {
           "class": "DepictionHeaderView",
           "title": "0.1.0"
