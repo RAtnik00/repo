@@ -1,10 +1,20 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aura Glass</title><style>:root{color-scheme:light dark}body{font:17px -apple-system,BlinkMacSystemFont,sans-serif;line-height:1.55;max-width:640px;margin:auto;padding:28px}img{width:96px;height:96px;border-radius:22px}h1{margin-bottom:0}dt{font-weight:600}dd{margin:0 0 12px;color:gray}</style>
-<img src="icon.png" alt="Aura Glass logo"><h1>Aura Glass</h1><p>By RAtnik00 · Version 0.1.0</p>
+<title>Aura Glass</title><style>
+body { font: 17px/1.6 system-ui; background: #0b0e14; color: #eef3ff; margin: auto; max-width: 1000px; padding: 24px; }
+a { color: #63b0ff; }
+.cover { display: block; width: 100%; height: auto; border-radius: 16px; }
+dt { font-weight: 600; }
+dd { margin: 0 0 12px; color: #b5c1d5; }
+</style>
+<img class="cover" src="cover.png" width="960" height="360" alt="Aura Glass logo"><h1>Aura Glass</h1><p>By RAtnik00 · Version 0.1.0</p>
 <p>Customizable glass materials for SpringBoard and Spotlight: Dock, folders, notifications, Control Center, volume HUD, lock screen controls and Search. Keyboard styling is not included.</p>
+<h2>Information</h2>
 <dl><dt>Tested device</dt><dd>iPhone X · iPhone10,6 · arm64</dd><dt>Tested iOS</dt><dd>16.7.5</dd><dt>Package</dt><dd>io.github.ratnik00.auraglass</dd></dl>
 <p>Requires rootless jailbreak, Substrate-compatible tweak injection and PreferenceLoader. Contains arm64 and arm64e slices. The arm64e slice and other iOS 16 versions have not been verified on hardware.</p>
+<h2>Changelog</h2>
+<h3>0.1.0</h3>
+<ul><li>Added material presets, tint controls, and live previews.</li><li>Reduced the delay before glass appears after startup.</li><li>Renamed the package and added migration for saved preferences.</li></ul>
 <p>After updating the renderer, use a jailbreak-preserving userspace reboot. Respring alone may retain the old renderer.</p>
 <p><a href="https://github.com/RAtnik00/auraglass/archive/2b53b01fc9f9b806afe281b9451e4a6b1b80a798.tar.gz">Source code for this build</a></p>
 </html>

@@ -21,7 +21,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "title": "Tested device",
+          "title": "Device tested on prior build",
           "text": "iPhone X (iPhone10,6, arm64)"
         },
         {
@@ -34,6 +34,22 @@
           "markdown": "Requires rootless jailbreak, Substrate-compatible tweak injection and PreferenceLoader. Package includes arm64 and arm64e slices; arm64e has not been tested on hardware. Other iOS 16 versions are not verified. After updating the renderer, use a jailbreak-preserving userspace reboot; respring alone may retain the old renderer."
         }
       ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "0.1.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Added material presets, tint controls, and live previews.\n- Reduced the delay before glass appears after startup.\n- Renamed the package and added migration for saved preferences."
+        }
+      ]
     }
-  ]
+  ],
+  "minVersion": "0.4",
+  "headerImage": "https://ratnik00.github.io/repo/depictions/aura-glass/cover.png"
 }
