@@ -39,6 +39,11 @@ for path in sorted((root / 'debs').glob('*.deb')):
             fields = fields.replace(' iOS 16-18 support is experimental.', '')
         fields += '\nDepiction: https://ratnik00.github.io/repo/depictions/nextclock/'
         fields += '\nSileoDepiction: https://ratnik00.github.io/repo/depictions/nextclock/depiction.json'
+    if 'Package: io.github.ratnik00.auraglass' in fields.splitlines():
+        depiction = 'https://ratnik00.github.io/repo/depictions/aura-glass/'
+        fields += f'\nIcon: {depiction}icon.png'
+        fields += f'\nDepiction: {depiction}'
+        fields += f'\nSileoDepiction: {depiction}sileo.json'
     fields += f'\nFilename: debs/{path.name}\nSize: {len(data)}\n'
     for label, algorithm in [('MD5sum', 'md5'), ('SHA1', 'sha1'), ('SHA256', 'sha256')]:
         fields += f'{label}: {hashlib.new(algorithm, data).hexdigest()}\n'

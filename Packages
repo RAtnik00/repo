@@ -264,3 +264,26 @@ MD5sum: 017b66d274700fbbe163612425ef28a8
 SHA1: 1ed8c461c9f733ded387a2c0defe525d4febeb91
 SHA256: 07308175ef2935b5978b99fe90fbaf7d70b8b8e9b0c6af894ee4b6d3a939370a
 
+Package: io.github.ratnik00.auraglass
+Name: Aura Glass
+Description: Customizable glass materials for SpringBoard and Spotlight on rootless iOS 16.
+Maintainer: RAtnik00
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader (>= 2.2.3), firmware (>= 16.0), firmware (<< 17.0)
+License: GPL-3.0-only
+Author: RAtnik00
+Conflicts: io.github.ratnik00.liquidglass16
+Replaces: io.github.ratnik00.liquidglass16
+Provides: io.github.ratnik00.liquidglass16
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 1460
+Icon: https://ratnik00.github.io/repo/depictions/aura-glass/icon.png
+Depiction: https://ratnik00.github.io/repo/depictions/aura-glass/
+SileoDepiction: https://ratnik00.github.io/repo/depictions/aura-glass/sileo.json
+Filename: debs/io.github.ratnik00.auraglass_0.1.0_iphoneos-arm64.deb
+Size: 239268
+MD5sum: 99f5c8605a7afb3b6afdcb1dd795cec4
+SHA1: 700c2523a65048cdc5070ce7e5cf89f2d1aa3648
+SHA256: b13a3d217d3528555a4d03aca70f40a24c13314bcec85c59324fdfa4b7103b9b
+
