@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**NextClock 1.2.0**\n\nSupports rootless iOS 15–18. Always-On Display rendering is experimental. A tester reported working clocks on iOS 18.7.1. Includes live preview, favorite packs, date font customization and clock packs per wallpaper.",
+          "markdown": "**NextClock 1.2.1**\n\nFixes unnecessary charging-return delays during ordinary iOS 15 wake transitions. Adds fallback AOD detection through Lock Screen traits and immediate clock updates during AOD transitions. Verification on affected devices is pending.\n\nSupports rootless iOS 15–18. Always-On Display support is experimental.",
           "useSpacing": true
         },
         {
@@ -90,7 +90,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Updated",
-          "text": "November 13, 2026"
+          "text": "December 11, 2026"
         },
         {
           "class": "DepictionTableTextView",
@@ -114,7 +114,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Support is entirely optional and does not unlock additional features. Includes adaptations from [FlexClock](https://github.com/tr3tol/FlexClock) by [tr3tol](https://github.com/tr3tol). [Source code (GPLv3)](https://github.com/RAtnik00/NextClock/tree/v1.2.0). Third-party artwork is separately credited.",
+          "markdown": "Support is entirely optional and does not unlock additional features. Includes adaptations from [FlexClock](https://github.com/tr3tol/FlexClock) by [tr3tol](https://github.com/tr3tol). [Source code (GPLv3)](https://github.com/RAtnik00/NextClock/tree/v1.2.1). Third-party artwork is separately credited.",
           "useSpacing": true
         }
       ]
@@ -123,6 +123,17 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.2.1",
+          "useMargins": true,
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Fixes unnecessary charging-return delays during ordinary iOS 15 wake transitions. Adds fallback AOD detection through Lock Screen traits and immediate clock updates during AOD transitions. Verification on affected devices is pending.",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.2.0",
