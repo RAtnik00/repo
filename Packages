@@ -283,6 +283,25 @@ MD5sum: 7fa7c372d28c3726f0b49e3b9911f556
 SHA1: 1747cecfd8aae1e1c96c43f78b6a4b78355017ab
 SHA256: a9050837fbaf100299fc83782853b91329bd53aa96cbc99dd16d3e85abb3a540
 
+Package: com.ratnik00.nextclock
+Name: NextClock
+Description: Animated Lock Screen clocks for rootless iOS 15-18.
+Maintainer: RAtnik00
+Author: RAtnik00
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Icon: https://ratnik00.github.io/repo/assets/nextclock-icon.png
+Architecture: iphoneos-arm64
+Version: 1.2.2
+Installed-Size: 19212
+Depiction: https://ratnik00.github.io/repo/depictions/nextclock/
+SileoDepiction: https://ratnik00.github.io/repo/depictions/nextclock/depiction.json
+Filename: debs/com.ratnik00.nextclock_1.2.2_iphoneos-arm64.deb
+Size: 14590174
+MD5sum: 996a48761dc9c199ba01a292de2b436f
+SHA1: e81486a0bddb686deafe3cef64812c60ccb18c41
+SHA256: 4ba4572c3689dfbcbc7442471943de6a1df56115cf52794fc7c967cc53592ea9
+
 Package: io.github.ratnik00.auraglass
 Name: Aura Glass
 Description: Customizable glass materials for SpringBoard and Spotlight on rootless iOS 16.

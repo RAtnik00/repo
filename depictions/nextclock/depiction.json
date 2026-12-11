@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**NextClock 1.2.1**\n\nFixes unnecessary charging-return delays during ordinary iOS 15 wake transitions. Adds fallback AOD detection through Lock Screen traits and immediate clock updates during AOD transitions. Verification on affected devices is pending.\n\nSupports rootless iOS 15–18. Always-On Display support is experimental.",
+          "markdown": "**NextClock 1.2.2**\n\nNew NextClock icon with a turquoise clock ring, white hands and a graphite background. Includes the wake-delay and AOD-transition changes from 1.2.1.\n\nSupports rootless iOS 15–18. Always-On Display is experimental.",
           "useSpacing": true
         },
         {
@@ -114,7 +114,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Support is entirely optional and does not unlock additional features. Includes adaptations from [FlexClock](https://github.com/tr3tol/FlexClock) by [tr3tol](https://github.com/tr3tol). [Source code (GPLv3)](https://github.com/RAtnik00/NextClock/tree/v1.2.1). Third-party artwork is separately credited.",
+          "markdown": "Support is entirely optional and does not unlock additional features. Includes adaptations from [FlexClock](https://github.com/tr3tol/FlexClock) by [tr3tol](https://github.com/tr3tol). [Source code (GPLv3)](https://github.com/RAtnik00/NextClock/tree/v1.2.2). Third-party artwork is separately credited.",
           "useSpacing": true
         }
       ]
@@ -123,6 +123,17 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.2.2",
+          "useMargins": true,
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "New NextClock icon with a turquoise clock ring, white hands and a graphite background. Includes the wake-delay and AOD-transition changes from 1.2.1.",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.2.1",
