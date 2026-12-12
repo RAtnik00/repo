@@ -21,7 +21,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.1.1~beta2"
+          "text": "0.1.1~beta3"
         },
         {
           "class": "DepictionTableTextView",
@@ -43,6 +43,14 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "0.1.1 beta 3"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Closed folder previews now use the native blur with a glass rim to address reported pixelation.\n- Reported crashes on iOS 15.1.1 RootHide and iOS 17 Dopamine are under investigation."
+        },
         {
           "class": "DepictionHeaderView",
           "title": "0.1.1 beta 2"
@@ -71,5 +79,5 @@
     }
   ],
   "minVersion": "0.4",
-  "headerImage": "https://ratnik00.github.io/repo/depictions/aura-glass/cover.png"
+  "headerImage": "https://ratnik00.github.io/repo/depictions/aura-glass/cover-beta3.png"
 }
