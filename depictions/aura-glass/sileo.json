@@ -21,7 +21,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.1.1~beta3"
+          "text": "0.1.1~beta4"
         },
         {
           "class": "DepictionTableTextView",
@@ -43,6 +43,14 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "0.1.1 beta 4"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- iOS 18 uses the system Spotlight search field and Notification Center transition. Glass remains on supported cards.\n- Verification on the reported device is pending. The keyboard highlight report remains open."
+        },
         {
           "class": "DepictionHeaderView",
           "title": "0.1.1 beta 3"
@@ -79,5 +87,5 @@
     }
   ],
   "minVersion": "0.4",
-  "headerImage": "https://ratnik00.github.io/repo/depictions/aura-glass/cover-beta3.png"
+  "headerImage": "https://ratnik00.github.io/repo/depictions/aura-glass/cover.png"
 }
