@@ -21,7 +21,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.1.1~beta4"
+          "text": "0.1.1~beta5"
         },
         {
           "class": "DepictionTableTextView",
@@ -43,6 +43,14 @@
       "class": "DepictionStackView",
       "tabname": "Changelog",
       "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "0.1.1 beta 5"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- iOS 17 uses native Lock Screen styling and disables live refraction. Wake and unlock were verified on iPhone 13, iOS 17.0.3.\n- Flashlight and timer draw glass edges without live refraction on iOS 17.\n- iOS 18 removes the extra strip under grouped notifications. Device testing is pending."
+        },
         {
           "class": "DepictionHeaderView",
           "title": "0.1.1 beta 4"
